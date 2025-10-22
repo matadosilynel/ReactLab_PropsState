@@ -1,25 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import Greeting from "./Greeting";
+import Counter from "./Counter";
+import InputFocus from "./InputFocus";
+import ParentCounter from "./ParentCounter";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: 20 }}>
+      <h1>React Lab: Props & State</h1>
+
+      <section>
+        <h3>Greeting Components</h3>
+        <Greeting name="Nic" />
+        <Greeting name="Mizzy" />
+        <Greeting name="Ilynel" />
+      </section>
+
+      <section>
+        <Counter />
+      </section>
+
+      <section>
+        <InputFocus />
+      </section>
+
+      <section>
+        <ParentCounter />
+      </section>
     </div>
   );
 }
-
-export default App;
